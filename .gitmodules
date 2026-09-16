@@ -1,6 +1,6 @@
 [submodule "Projects/p0-person-201"]
 	path = Projects/p0-person-201
 	url = https://coursework.cs.duke.edu/dms185/p0-person-201.git
-[submodule "Projects/Projects/p1-markov"]
-	path = Projects/Projects/p1-markov
-	url = git@coursework.cs.duke.edu:dms185/p1-markov.git
+[submodule "Projects/p1-markov"]
+	path = Projects/p1-markov
+	url = https://coursework.cs.duke.edu/dms185/p1-markov.git
