@@ -4,3 +4,6 @@
 [submodule "Projects/p1-markov"]
 	path = Projects/p1-markov
 	url = https://coursework.cs.duke.edu/dms185/p1-markov.git
+[submodule "Projects/p2-markov-classifier"]
+	path = Projects/p2-markov-classifier
+	url = https://coursework.cs.duke.edu/dms185/p2-markov-classifier.git
