@@ -7,3 +7,6 @@
 [submodule "Projects/p2-markov-classifier"]
 	path = Projects/p2-markov-classifier
 	url = https://coursework.cs.duke.edu/dms185/p2-markov-classifier.git
+[submodule "Projects/p3-dna-ilnked"]
+	path = Projects/p3-dna-ilnked
+	url = https://coursework.cs.duke.edu/dms185/p3-dna-ilnked.git
