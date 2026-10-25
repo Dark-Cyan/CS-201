@@ -1,7 +1,5 @@
 import java.util.*;
 
-import org.w3c.dom.Node;
-
 public class AlphaLength {
     public ListNode create (String[] words) {
         HashMap<String, Integer> len = new HashMap<>();
