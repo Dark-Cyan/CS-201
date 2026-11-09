@@ -10,3 +10,6 @@
 [submodule "Projects/p3-dna-ilnked"]
 	path = Projects/p3-dna-ilnked
 	url = https://coursework.cs.duke.edu/dms185/p3-dna-ilnked.git
+[submodule "Projects/p4-autocomplete"]
+	path = Projects/p4-autocomplete
+	url = https://coursework.cs.duke.edu/dms185/p4-autocomplete.git
