@@ -13,3 +13,6 @@
 [submodule "Projects/p4-autocomplete"]
 	path = Projects/p4-autocomplete
 	url = https://coursework.cs.duke.edu/dms185/p4-autocomplete.git
+[submodule "Projects/P5-Percolation"]
+	path = Projects/P5-Percolation
+	url = https://coursework.cs.duke.edu/dms185/P5-Percolation.git
