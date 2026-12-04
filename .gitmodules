@@ -19,3 +19,6 @@
 [submodule "Projects/P6-Huffman"]
 	path = Projects/P6-Huffman
 	url = https://coursework.cs.duke.edu/dms185/P6-Huffman.git
+[submodule "Projects/p7-word-similarities-dbscan"]
+	path = Projects/p7-word-similarities-dbscan
+	url = https://coursework.cs.duke.edu/dms185/p7-word-similarities-dbscan.git
