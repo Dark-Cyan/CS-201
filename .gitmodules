@@ -16,3 +16,6 @@
 [submodule "Projects/P5-Percolation"]
 	path = Projects/P5-Percolation
 	url = https://coursework.cs.duke.edu/dms185/P5-Percolation.git
+[submodule "Projects/P6-Huffman"]
+	path = Projects/P6-Huffman
+	url = https://coursework.cs.duke.edu/dms185/P6-Huffman.git
